@@ -1,0 +1,148 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #a1c4fd, #c2e9fb); /* soft gradient for mind stimulation */
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: #333;
+  background: url('wp.jpg') no-repeat center center fixed;
+  background-size: cover;
+  position: relative;
+}
+
+
+.container {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  width: 90%;
+  max-width: 650px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.hidden {
+  display: none;
+}
+
+h1, h2 {
+  font-weight: 700;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+  color: #1a237e; 
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+button {
+  margin: 10px 5px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  background: linear-gradient(135deg, #ffecd2, #fcb69f);
+  color: #333;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  background: linear-gradient(135deg, #fcb69f, #ffecd2);
+}
+
+@media (max-width: 480px) {
+  button {
+    width: 100%;
+    margin: 8px 0;
+  }
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: #1a237e;
+  box-shadow: 0 0 8px rgba(26, 35, 126, 0.3);
+}
+
+.question {
+  text-align: left;
+  margin-bottom: 20px;
+  padding: 15px;
+  border-left: 5px solid #ffb74d; 
+  background: #f1f8e9; 
+  border-radius: 10px;
+}
+
+.correct {
+  color: #2e7d32;
+  font-weight: bold;
+  background: rgba(46, 125, 50, 0.1);
+  padding: 2px 5px;
+  border-radius: 4px;
+}
+
+.wrong {
+  color: #c62828;
+  font-weight: bold;
+  background: rgba(198, 40, 40, 0.1);
+  padding: 2px 5px;
+  border-radius: 4px;
+}
+
+
+#answer-review {
+  text-align: left;
+  margin-top: 15px;
+  padding: 15px;
+  background: #fff8e1; 
+  border-radius: 12px;
+  max-height: 50vh;
+  overflow-y: auto;
+}
+
+#score {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #1a237e;
+}
+
+#quiz-container {
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+
+@media (max-width: 480px) {
+  body {
+    padding: 10px;
+  }
+
+  .container {
+    padding: 20px;
+  }
+
+  p, label {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+}

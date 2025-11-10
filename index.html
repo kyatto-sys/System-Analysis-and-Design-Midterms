@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Midterm Review = System Analysis and Design - Memorize through repetitive questions </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="main-menu" class="container">
+    <h1>Midterm Review - System Analysis and Design - Memorize through repetitive method </h1>
+    <p>Select a module to begin:</p>
+    <button onclick="startModule(1)">Module 1 Review</button>
+    <button onclick="startModule(2)">Module 2 Review</button>
+    <button onclick="startModule(3)">Module 3 Review</button>
+    <button onclick="startModule(4)">Module 4 Review</button>
+    <button onclick="startModule(5)">Module 5 Review</button>
+    <button onclick="startModule(6)">Module 6 Review</button>
+    <button onclick="startModule(7)">Module 7 Review</button>
+    <button onclick="startModule(8)">Module 8 Review</button>
+  </div>
+
+  <div id="quiz-container" class="container hidden">
+    <h2 id="module-title"></h2>
+    <div id="question-box"></div>
+    <button id="submit-btn" onclick="submitAnswers()">Submit Answers</button>
+  </div>
+
+  <div id="result-container" class="container hidden">
+    <h2>Results</h2>
+    <p id="score"></p>
+    <div id="answer-review"></div>
+    <div class="buttons">
+      <button onclick="tryAgain()">Try Again</button>
+      <button onclick="continueQuiz()">Continue</button>
+      <button onclick="backToMenu()">Back to Menu</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
